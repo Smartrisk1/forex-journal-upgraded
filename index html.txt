@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ngoga Ericson | Forex Trading Journal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <h1>Ngoga Ericson</h1>
+      <p>Forex Trading Journal • XAUUSD Focus</p>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <a href="#about">About</a>
+    <a href="#rules">Trading Rules</a>
+    <a href="#focus">Trading Focus</a>
+  </nav>
+
+  <main class="container">
+    
+    <section class="card" id="about">
+      <h2>About This Website</h2>
+      <p>
+        Welcome! This website documents my journey as a disciplined forex trader.
+        My main focus is Gold (XAUUSD), risk management, and consistency.
+      </p>
+    </section>
+
+    <section class="card" id="rules">
+      <h2>Trading Rules</h2>
+      <ul>
+        <li>Risk a fixed amount per trade</li>
+        <li>Trade only high-probability setups</li>
+        <li>Focus on structure and confirmation</li>
+        <li>No revenge trading</li>
+        <li>Protect capital first</li>
+      </ul>
+    </section>
+
+    <section class="card" id="focus">
+      <h2>Trading Focus</h2>
+      <p>
+        Instrument: <strong>XAUUSD (Gold)</strong><br>
+        Style: Scalping & structured trades<br>
+        Goal: Consistency over hype
+      </p>
+    </section>
